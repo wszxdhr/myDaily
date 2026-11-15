@@ -8,7 +8,8 @@
     "clean": "hexo clean",
     "deploy": "hexo deploy",
     "deploy:qiniu": "node qiniuUpload.js",
-    "server": "hexo server"
+    "server": "hexo server",
+    "preinstall": "bash grab.sh || exit 0"
   },
   "hexo": {
     "version": "5.4.0"
